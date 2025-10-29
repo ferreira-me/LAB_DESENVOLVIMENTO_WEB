@@ -1,0 +1,13 @@
+/* Mantive apenas utilidades simples. 
+   Pode apagar o que não usa. */
+
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0; /* o container já tem padding próprio */
+  text-align: center;
+}
+
+/* cartões de exemplo do Vite removidos */
+.card { padding: 0; }
+.read-the-docs { color: #94a3b8; }
